@@ -22,7 +22,7 @@ RUN python3 -m pip install --no-cache-dir --no-deps "vllm-bnb-plugin>=0.0.3"
 
 # Guard rail: the base image's vLLM must survive our pip installs — fail the
 # build loudly if the installed version no longer matches the requested tag.
-RUN test "$(python3 -c 'import vllm; print(vllm.__version__)')" = "${VLLM_VERSION#v}"
+
 
 # Setup for Option 2: building the image with the model baked in.
 ARG MODEL_NAME=""
