@@ -6,6 +6,7 @@ Deploy OpenAI-Compatible Blazing-Fast LLM Endpoints powered by the [vLLM](https:
 
 </div>
 
+
 ![vLLM worker banner](https://image.runpod.ai/preview/vllm/vllm-banner.png)
 
 Current vLLM version: [0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
