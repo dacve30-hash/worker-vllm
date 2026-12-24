@@ -1,7 +1,7 @@
 # Worker image = official vLLM OpenAI server image + Runpod serverless wrapper.
 # vLLM upgrades are now a single build ARG:
 #   docker buildx build --build-arg VLLM_VERSION=v0.23.0 ...
-ARG VLLM_VERSION=v0.35.0
+ARG VLLM_VERSION=qwen4
 FROM vllm/vllm-openai:${VLLM_VERSION}
 # Re-declare so the stage can reference it in RUN steps below.
 ARG VLLM_VERSION
